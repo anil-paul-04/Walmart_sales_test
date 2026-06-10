@@ -1,11 +1,11 @@
-Walmart Sales Data Analysis using SQL
-Overview
+# Walmart Sales Data Analysis using SQL
+## Overview
 
 This project analyzes Walmart sales data using SQL Server to extract meaningful business insights from transactional data. The analysis focuses on sales performance, customer behavior, branch performance, payment preferences, product categories, and revenue trends.
 
 Dataset
 
-The dataset contains Walmart sales transaction records, including:
+## The dataset contains Walmart sales transaction records, including:
 
 Branch
 City
@@ -21,7 +21,8 @@ Tools Used
 SQL Server
 SQL (T-SQL)
 GitHub
-Business Questions Solved
+
+## Business Questions Solved
 1. Payment Method Analysis
 Identified different payment methods used by customers.
 Calculated the number of transactions and total quantity sold for each payment method.
@@ -65,7 +66,8 @@ Customer Behavior Analysis
 Time-Series Analysis
 Query Optimization
 Reporting and Insight Generation
-Repository Structure
+
+## Repository Structure
 Walmart-Sales-Analysis/
 │
 ├── Walmart_Analysis.sql
